@@ -1,0 +1,1 @@
+Neovim Lua script reading a gzipped LSP log stream to count bookmark sync diagnostics and emit a unified diff with clean SIGPIPE handling.
